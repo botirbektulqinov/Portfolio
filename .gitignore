@@ -23,6 +23,7 @@
 # misc
 .DS_Store
 *.pem
+/Resume_Botirbek.pdf
 
 # debug
 npm-debug.log*
